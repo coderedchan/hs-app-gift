@@ -1,0 +1,15 @@
+Project title
+MemoryQuest — The Coastal Atlas
+
+Project description
+Follow the coast through five memory puzzles, collect keepsakes, and open a letter at the lighthouse. The shore and pine paths each reveal different handwritten notes. This edition uses fictional sample memories from Jules to Rowan.
+
+Files
+MemoryQuest.html — Open in a browser to play the standalone edition with built-in hints.
+MemoryQuest-source.zip — Editable project, artwork, story configuration, server-side AI companion, tests, and setup instructions.
+
+Handshake submission status
+A verified public game URL is still needed. Once published, check it on desktop and mobile, share it with the recipient, and paste that same URL into the Handshake form. Submission and recipient delivery are pending.
+
+Handshake form
+https://app.joinhandshake.com/learn/make-an-app-as-a-gift-16daa504/submit

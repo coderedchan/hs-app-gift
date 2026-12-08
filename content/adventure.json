@@ -1,0 +1,189 @@
+{
+  "id": "coastal-atlas-sample-v1",
+  "sample": true,
+  "recipient": "Rowan",
+  "sender": "Jules",
+  "title": "The Coastal Atlas",
+  "welcome": "I drew a little map of our coast for you. Start by the harbor and follow it as far as the light.",
+  "letter": [
+    "My favorite thing about that trip was how often we stopped. A cup of tea took an hour. A wrong turn became the walk we still talk about.",
+    "I kept the map. There’s room on the back for another trip, and I’d love to draw it with you. Meet me at the harbor next Saturday. I’ll bring the thermos."
+  ],
+  "routes": [
+    {
+      "name": "Follow the shore",
+      "intro": "Salt on the rail. Gulls on the wind. You’ll reach each memory along the water.",
+      "ending": "Next time, let’s follow the tide out.",
+      "short": "Shore"
+    },
+    {
+      "name": "Take the pine trail",
+      "intro": "Needles soften your footsteps. You’ll approach each memory through the trees.",
+      "ending": "Next time, let’s take the long way through the pines.",
+      "short": "Pine trail"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The harbor café",
+      "place": "Harbor",
+      "kind": "riddle",
+      "label": "A harbor riddle",
+      "keepsake": "The enamel cup",
+      "token": "cup",
+      "intro": [
+        "The water taps the café steps. A blue cup waits beside the till.",
+        "Through a gap in the pines you spot the café window and a blue cup on the sill."
+      ],
+      "question": "I wore a blue coat and had one ear. You held me by it while your tea cooled. What was I?",
+      "answers": [
+        "cup",
+        "mug",
+        "enamel cup",
+        "blue cup",
+        "tea cup",
+        "coffee mug",
+        "blue enamel mug",
+        "blue enamel cup"
+      ],
+      "hints": [
+        "My ear was a handle.",
+        "You drank tea from me.",
+        "A cup or a mug would fit."
+      ],
+      "story": "At the harbor café we shared a pot of tea. You picked the chipped blue enamel cup because it looked like the sea.",
+      "note": "You always found the good cup.",
+      "margins": [
+        "The blue glaze caught the same green light as the harbor water.",
+        "From the trees, the cup was the first spot of blue in the café window."
+      ],
+      "verified": false
+    },
+    {
+      "title": "The pine fork",
+      "place": "Pinewood",
+      "kind": "quiz",
+      "label": "A choice at the fork",
+      "keepsake": "The paper map",
+      "token": "map",
+      "intro": [
+        "The shore path ends at a crooked sign. Someone drew a pinecone beside the words Pine Ridge.",
+        "At the fork, a pinecone is scratched into the post for Pine Ridge."
+      ],
+      "question": "Which sign led us to the lookout?",
+      "options": [
+        "Pebble Beach",
+        "Pine Ridge",
+        "Ferry Landing"
+      ],
+      "answers": [
+        "Pine Ridge"
+      ],
+      "hints": [
+        "Look for the little drawing on the sign.",
+        "The pinecone marks the way.",
+        "Choose Pine Ridge."
+      ],
+      "story": "We took the Pine Ridge fork. At the lookout, we folded our paper map to mark the spot.",
+      "note": "I still open the map along that fold.",
+      "margins": [
+        "From below, the lookout seemed much farther away than it was.",
+        "There was a trace of pencil dust in the crease of the map."
+      ],
+      "verified": false
+    },
+    {
+      "title": "The picnic cove",
+      "place": "Picnic cove",
+      "kind": "photo",
+      "label": "A scattered photograph",
+      "keepsake": "The picnic print",
+      "token": "camera",
+      "photo": "/picnic.jpg",
+      "alt": "Picnic photograph with a red thermos on the left, blue cup in the middle and a striped towel on the right.",
+      "intro": [
+        "Three strips of a photograph wash up at the cove.",
+        "A photograph tucked under the picnic bench has come apart in strips."
+      ],
+      "question": "Tap the strips in their original order, from left to right.",
+      "answers": [
+        "0,1,2"
+      ],
+      "hints": [
+        "Look for where the shoreline continues.",
+        "The red thermos stood on the left.",
+        "Start with the thermos, then the cup, then the towel."
+      ],
+      "story": "At the cove we unpacked the red thermos, blue cup and striped towel. The tea went cold while we watched the inlet.",
+      "note": "Some afternoons deserve a whole roll of film.",
+      "margins": [
+        "The water in the photograph is almost the same blue as the cup.",
+        "You can follow the line of the trees all the way across the print."
+      ],
+      "verified": false
+    },
+    {
+      "title": "The keeper’s shelf",
+      "place": "Keeper’s hut",
+      "kind": "hidden",
+      "label": "A hidden object",
+      "keepsake": "The brass key",
+      "token": "key",
+      "intro": [
+        "The tide leaves you at the keeper’s hut. A shelf of little treasures catches the light.",
+        "The trees thin behind the hut. Inside, sunlight falls across the keeper’s shelf."
+      ],
+      "question": "Find the little brass key among the keeper’s things.",
+      "answers": [
+        "key"
+      ],
+      "hints": [
+        "Look along the lower part of the shelf.",
+        "The key sits beside the shell.",
+        "Look just to the right of the shell."
+      ],
+      "story": "In the keeper’s hut a little brass key lay beside a shell. It opened the door to the lantern room.",
+      "note": "Funny how small the key was for such a tall door.",
+      "margins": [
+        "The shell beside the key had a sea-green shadow.",
+        "The key was the one thing on the wooden shelf that caught the light."
+      ],
+      "verified": false
+    },
+    {
+      "title": "The last light",
+      "place": "Lighthouse",
+      "kind": "text",
+      "label": "A phrase to remember",
+      "keepsake": "The lantern seal",
+      "token": "star",
+      "intro": [
+        "You climb above the waves. In the glass, a penciled line reads: Leave a light on.",
+        "From the lantern room the forest looks tiny. On the sill: Leave a light on."
+      ],
+      "question": "What did the note ask us to do? Use your own words.",
+      "answers": [
+        "leave a light on",
+        "keep the light on",
+        "leave the light on",
+        "keep a light burning",
+        "leave a lamp lit",
+        "keep the lamp lit",
+        "keep a light on",
+        "leave the lantern lit"
+      ],
+      "hints": [
+        "It was a promise about the lantern.",
+        "Think about keeping a light burning.",
+        "The words were “Leave a light on.”"
+      ],
+      "story": "Up in the lantern room we found a note that said “Leave a light on.” We wrote the words on the back of our map.",
+      "note": "This one is my way of leaving a light on for you.",
+      "margins": [
+        "From up here, the inlet bends like the handle of that first blue cup.",
+        "From the lantern room you can trace the whole dark line of pines."
+      ],
+      "verified": false
+    }
+  ]
+}
